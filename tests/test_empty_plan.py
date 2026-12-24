@@ -56,3 +56,9 @@ def test_stopping_before_the_first_token_is_not_a_model_failure(monkeypatch):
     result = plan(monkeypatch, END, stop=True)
     assert result.status == "stopped" and result.summary == "user stop"
     assert not result.failed_model
+
+def test_stopping_before_the_first_token_is_not_a_model_failure2(monkeypatch):
+    result = plan(monkeypatch, END, stop=True)
+    assert result.status == "stopped" and result.summary == "user stop"
+    assert not result.failed_model
+
